@@ -28,25 +28,10 @@
       } catch (e) { }
     })();
   </script>
-  <script type="module" crossorigin src="/pcngon-vue/assets/index-DiKVvhxN.js"></script>
+  <script type="module" crossorigin src="/pcngon-vue/assets/index-LEvwwHWD.js"></script>
   <link rel="stylesheet" crossorigin href="/pcngon-vue/assets/index-BJmQVJuS.css">
 <meta name="robots" content="noindex,nofollow">
-<script>
-const restrictDemo=()=>{
- const blocked=/^\/pcngon-vue\/(dang-nhap|tai-khoan|thanh-toan)\/?$/.test(location.pathname)
- const main=document.querySelector('main')
- if(main && blocked && !main.inert) main.inert=true
- if(main && !blocked && main.inert) main.inert=false
- for(const f of document.querySelectorAll('input[type=password]:not(:disabled)')) f.disabled=true
- document.getElementById('demo-note').hidden=!blocked
-}
-window.addEventListener('DOMContentLoaded',()=>{
- const note=document.createElement('div');note.id='demo-note';note.style='position:fixed;top:28%;left:50%;transform:translateX(-50%);z-index:2147483647;background:white;color:#15251c;padding:28px;box-shadow:0 0 0 100vmax #06150f99;border-radius:16px;width:min(88vw,420px);font:16px/1.6 Inter,sans-serif'
- note.innerHTML='<strong>PCNGON · Bản demo</strong><p>Tài khoản và thanh toán chưa mở trên bản xem thử.</p><a href="/pcngon-vue/san-pham/" style="color:#436800">Xem sản phẩm →</a>'
- document.body.append(note);restrictDemo()
- new MutationObserver(restrictDemo).observe(document.querySelector('#app'),{childList:true,subtree:true})
-})
-</script></head>
+</head>
 
 <body>
   <div id="app"></div>
